@@ -1,0 +1,2 @@
+﻿session_id,date,start_time,video_name,frames_processed,avg_empty,avg_occupied,avg_moving_car,avg_occupancy,duration_seconds
+7f1e2cee-0479-4f86-9ae1-1db1154f2b4d,2026-12-17,2026-12-17T14:57:39+07:00,istockphoto-1395004098-640_adpp_is.mp4,210,0.0,0.0333,3.1143,3.3333,37.375
